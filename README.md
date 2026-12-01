@@ -164,27 +164,27 @@ GrievanceAI/
 
 ## 8. Screenshots
 
-> *Replace the placeholder paths below with actual screenshots captured from the live dashboard before final submission.*
+All screenshots below were captured from the running GrievanceAI application using the synthetic demonstration dataset (`1440px` full-page desktop views):
 
-### Overview Dashboard
-![Overview Dashboard Placeholder](docs/screenshots/01-overview-dashboard.png)
-*Executive KPIs, 6-month grievance vs. repeat velocity chart, root-cause breakdown, and high-severity clusters.*
+### 1. Overview Dashboard
+![Overview Dashboard](docs/screenshots/01-overview.png)
+*Executive KPIs, 6-month grievance vs. repeat velocity chart, root-cause share breakdown, departmental vulnerability chart, and high-severity repeat clusters.*
 
-### Complaints Explorer & Drilldown Modal
-![Complaints Explorer Placeholder](docs/screenshots/02-complaints-explorer.png)
-*Multi-filter grievance table with repeat-only toggle, SLA breach indicators, and complaint audit modal.*
+### 2. Complaints Explorer
+![Complaints Explorer](docs/screenshots/02-complaints-explorer.png)
+*Multi-parameter grievance table with search, department/district/status/priority filters, repeat-only toggle, SLA breach indicators, and audit drilldown.*
 
-### Repeat Complaint Detection
-![Repeat Complaint Detection Placeholder](docs/screenshots/03-repeat-detection.png)
-*4-phase chronic grievance loop anatomy and cluster-level churn analysis.*
+### 3. Repeat Detection
+![Repeat Detection](docs/screenshots/03-repeat-detection.png)
+*4-phase chronic grievance loop anatomy, failure cluster cards, churn metrics, and linked synthetic grievances.*
 
-### Root Cause Intelligence & District Analytics
-![Root Cause Intelligence Placeholder](docs/screenshots/04-root-cause-intelligence.png)
-*Systemic failure mode comparisons alongside district-level repeat rate vs. SLA compliance analytics.*
+### 4. Root Cause Intelligence
+![Root Cause Intelligence](docs/screenshots/04-root-cause-intelligence.png)
+*Pathology domain filters, failure mode friction vs. repeat vulnerability comparison chart, and diagnostic cards (`RC-01`–`RC-05`).*
 
-### Preventive Recommendations & Intervention Tracking
-![Intervention Tracking Placeholder](docs/screenshots/05-intervention-tracking.png)
-*Policy/SOP intervention blueprints and mission milestone execution progress.*
+### 5. Preventive Actions
+![Preventive Actions](docs/screenshots/05-preventive-actions.png)
+*Prescriptive policy & SOP recommendations (`REC-01`–`REC-05`) with projected repeat reduction metrics and implementation steps.*
 
 ---
 
