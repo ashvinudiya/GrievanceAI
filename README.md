@@ -1,101 +1,130 @@
 # GrievanceAI
 
-**Grievance Root-Cause Intelligence & Repeat-Complaint Prevention**  
-Built for the **PromptWars P1 Challenge**.
+**Grievance Root-Cause Intelligence & Repeat-Complaint Prevention Dashboard**  
+*Built for the PromptWars P1 Challenge*
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-7C3AED?style=for-the-badge)](https://grievanceai-21rg.onrender.com)
+[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
 ---
 
-## 🏛️ Executive Summary
+## 🌐 Live Demo
 
-In public administration, grievance redressal systems frequently measure efficiency purely by ticket throughput and nominal SLA closure speeds. However, this metric often incentivizes superficial closures where tickets are marked "Resolved" on paper while the physical ground failure persists. As a result, citizens are forced into frustrating repeat grievance loops.
-
-**GrievanceAI** shifts the administrative paradigm from **reactive ticket handling** to **proactive root-cause intelligence**:
-1. **Detects Repeat Grievance Cycles:** Algorithmic clustering by citizen hash, spatial proximity, and recurrence windows.
-2. **Diagnoses Systemic Root Causes:** Identifies spare parts buffer depletion, premature SLA-driven closures, asynchronous portal sync errors, and biometric reader degradation.
-3. **Formulates Preventive Policy Actions:** Prescribes actionable SOP revisions, closed-loop citizen OTP sign-offs, and automated deemed approvals.
-4. **Tracks Intervention Telemetry:** Monitors real-time repeat complaint churn drop, budget allocation, and averted grievance counts.
+Explore the deployed application here:  
+👉 **[https://grievanceai-21rg.onrender.com](https://grievanceai-21rg.onrender.com)**
 
 ---
 
-## ⚠️ Synthetic Data & Ethical Compliance Disclaimer
+## ⚠️ Important Disclaimer: Synthetic Demo Data & Prototype Scope
 
-> **IMPORTANT DISCLAIMER:**  
-> All records, citizen names, phone numbers, tracking IDs, and departmental metrics displayed in GrievanceAI are **100% synthetically generated** for algorithmic simulation, benchmarking, and prototyping in the PromptWars P1 challenge.
-> - **Zero connection** to live citizen personal data or CM Helpline 181 production databases.
-> - **Zero fabricated AI results** or mock official government endorsements.
-> - Transparent heuristic and rule-based diagnostic models.
-
----
-
-## 🚀 Key Features & Modules
-
-| Module | Purpose |
-| :--- | :--- |
-| **1. Overview Dashboard** | Executive KPIs, longitudinal grievance vs. repeat inflow velocity, root-cause share, and high-urgency repeat hotspots. |
-| **2. Complaints Explorer** | Multi-parameter search and filtering across 7 departments, 10 districts, SLA breach hours, and repeat counts with full modal drilldown. |
-| **3. Repeat Complaint Detection** | Cluster engine tracking recurrence windows (e.g., 8.4-day average), citizen churn rates, and repeat cycle phases. |
-| **4. Root Cause Intelligence** | Institutional failure modes (e.g., Buffer depletion, SLA paper closures, database locks) with friction indices and preventive potential rates. |
-| **5. District-wise Analytics** | Cross-district comparative league table, repeat rate vs. SLA compliance correlation, and district spotlight drilldown. |
-| **6. Preventive Recommendations** | Policy and operational interventions with projected repeat complaint reduction percentages and step-by-step checklists. |
-| **7. Intervention Tracking** | Real-world telemetry tracking baseline vs. current repeat rates, milestones, budgets, and cumulative averted grievances. |
+> **Please Read Carefully Before Evaluating:**
+> - **Synthetic Data Only:** All grievance records, citizen names, masked phone numbers, district metrics, cluster counts, confidence scores, and intervention telemetry in this application are **100% synthetically generated** in [`src/data/syntheticData.ts`](src/data/syntheticData.ts) for prototyping and demonstration purposes.
+> - **No Live Government Integration:** GrievanceAI is **not connected** to any real government portal, citizen database, or live CM Helpline 181 system.
+> - **No Live AI/ML Backend:** The current implementation is a pure client-side React + TypeScript frontend prototype. Analytical tags, sentiment/confidence scores, repeat clusters, and root-cause summaries are pre-structured demonstration fixtures rather than outputs from a live machine learning or LLM backend.
 
 ---
 
-## 🛠️ Technology Stack
+## 1. Project Overview
 
-- **Frontend Framework:** React 18 with TypeScript
-- **Bundler & Build Tool:** Vite
-- **Styling & Theme:** Tailwind CSS with custom **Navy & Purple** government-tech theme
-- **Data Visualizations:** Recharts (ComposedChart, AreaChart, BarChart, PieChart)
-- **Icons:** Lucide Icons (`lucide-react`)
-- **Typography:** Inter & JetBrains Mono
+**GrievanceAI** is an interactive public-sector analytics dashboard prototype designed for the **PromptWars P1 Challenge**. It demonstrates how public grievance redressal workflows can shift from reactive, ticket-by-ticket closure tracking to proactive **repeat-complaint detection**, **systemic root-cause diagnosis**, and **preventive intervention monitoring**.
+
+Designed with a dark navy and purple institutional theme, the dashboard provides responsive desktop and mobile navigation across seven specialized analytical views, interactive chart visualizations, multi-criteria filtering, and record-level drilldown modals.
 
 ---
 
-## 💻 Setup & Local Development
+## 2. Problem Statement
+
+Conventional public grievance systems typically evaluate departmental performance using surface-level metrics such as total ticket throughput and nominal Service Level Agreement (SLA) closure times. While useful for tracking volume, this approach creates several systemic blind spots:
+
+1. **Premature Administrative Closures:** Tickets may be marked `"Resolved"` on paper to meet SLA deadlines even when the underlying issue (e.g., a failed distribution transformer or contaminated water line) remains unresolved on the ground.
+2. **Hidden Repeat-Complaint Loops:** Citizens forced to re-file the same issue multiple times generate duplicate workload, inflate complaint counts, and erode public trust, yet repeat filings are often treated as isolated new tickets.
+3. **Lack of Systemic Visibility:** Without grouping grievances by recurring failure patterns across blocks, departments, and root causes (such as spare-parts depletion, database sync deadlocks, or vendor non-compliance), administrators treat symptoms rather than underlying institutional bottlenecks.
+
+---
+
+## 3. Proposed Solution
+
+**GrievanceAI** models an intelligence-first workflow built around four pillars:
+
+1. **Repeat-Complaint Clustering:** Surfaces recurring grievance loops across citizens, departments, and geographic pockets, highlighting churn rates and average recurrence windows alongside the 4-phase anatomy of a chronic grievance loop.
+2. **Root-Cause Taxonomy:** Maps recurring tickets to structural failure categories—*Process Bottleneck*, *Infrastructure Deficit*, *Vendor SLA Failure*, and *Data / Billing Asymmetry*—complete with friction indices and preventive potential estimates.
+3. **Geographic & Departmental Benchmarking:** Compares repeat complaint rates against SLA compliance across districts and departments to pinpoint high-risk hotspots.
+4. **Closed-Loop Preventive Action & Tracking:** Connects root-cause findings to actionable SOP/policy recommendations and monitors ground-level intervention missions from baseline repeat rates toward target thresholds.
+
+---
+
+## 4. Key Features & Modules
+
+The application is structured around a responsive sidebar and top global search header (`src/App.tsx`), providing seven interactive pages and a complaint drilldown modal:
+
+| # | Module | Source File | Implemented Capabilities |
+| :--- | :--- | :--- | :--- |
+| 1 | **Overview Dashboard** | [`OverviewDashboard.tsx`](src/components/pages/OverviewDashboard.tsx) | Executive KPI summary cards (28,450 total demo batch volume, 22.6% repeat rate, 14 active clusters, 18,200 projected annual grievances averted), 6-month inflow vs. repeat velocity `ComposedChart`, root-cause share `PieChart`, departmental repeat breakdown `BarChart`, and top high-severity repeat clusters. |
+| 2 | **Complaints Explorer** | [`ComplaintsExplorer.tsx`](src/components/pages/ComplaintsExplorer.tsx) | Interactive triage table over 12 detailed synthetic grievance records across 7 departments and 10 districts. Supports global/local text search, dropdown filters (department, district, status, priority), a **Repeat Complaints Only** toggle, sorting (date, repeat count, SLA breach hours), and a full audit modal ([`ComplaintModal.tsx`](src/components/common/ComplaintModal.tsx)). |
+| 3 | **Repeat Complaint Detection** | [`RepeatComplaintDetection.tsx`](src/components/pages/RepeatComplaintDetection.tsx) | Visualizes the 4-phase chronic grievance lifecycle and provides master-detail exploration across 6 synthetic failure clusters (`CLUST-TRF-01`, `CLUST-WTR-02`, `CLUST-PDS-03`, `CLUST-REV-04`, `CLUST-PWD-05`, `CLUST-DIS-07`) with linked sample complaints that open in the drilldown modal. |
+| 4 | **Root Cause Intelligence** | [`RootCauseIntelligence.tsx`](src/components/pages/RootCauseIntelligence.tsx) | Domain filter pills (*Process Bottleneck*, *Infrastructure Deficit*, *Vendor SLA Failure*, *Data / Billing Asymmetry*), a grouped Recharts `BarChart` comparing repeat rate, friction index, and preventive potential, and 5 diagnostic cards (`RC-01` to `RC-05`) detailing drivers, failure modes, and remedies. |
+| 5 | **District-wise Analytics** | [`DistrictAnalytics.tsx`](src/components/pages/DistrictAnalytics.tsx) | Regional zone filters (*Central*, *Eastern*, *Western*, *Northern*, *Southern*), district search, Recharts comparison of Repeat Rate % vs. SLA Compliance %, sortable 10-district league table, and an interactive District Spotlight panel. |
+| 6 | **Preventive Recommendations** | [`PreventiveRecommendations.tsx`](src/components/pages/PreventiveRecommendations.tsx) | Pipeline status filtering (*Approved by Department*, *Pilot in Progress*, *Implemented*, *Ready for Review*) and master-detail breakdown of 5 policy/SOP recommendations (`REC-01` to `REC-05`) showing projected monthly averted grievances, feasibility scores, and implementation steps. |
+| 7 | **Intervention Tracking** | [`InterventionTracking.tsx`](src/components/pages/InterventionTracking.tsx) | Tracks 4 intervention missions (`INT-2024-01` through `INT-2024-04`) with allocated budgets, baseline vs. current vs. target repeat-rate progress bars, field update notes, and milestone verification checklists. |
+
+---
+
+## 5. Technologies Used
+
+From [`package.json`](package.json) and project configuration:
+
+- **Framework:** React `18.3.1` with TypeScript `5.6.3` (strict mode enabled)
+- **Build Tool & Dev Server:** Vite `6.0.1` (`@vitejs/plugin-react`)
+- **Styling:** Tailwind CSS `3.4.16`, PostCSS, Autoprefixer, custom dark navy & purple palette in [`tailwind.config.js`](tailwind.config.js)
+- **Data Visualization:** Recharts `2.13.3` (`ComposedChart`, `Area`, `Line`, `BarChart`, `Bar`, `PieChart`, `Pie`, `ResponsiveContainer`)
+- **Icons:** Lucide React `1.16.0`
+- **Fonts:** Inter & JetBrains Mono (via Google Fonts in [`index.html`](index.html))
+
+---
+
+## 6. How to Run the Project Locally
 
 ### Prerequisites
-- **Node.js**: v18.0.0 or later (Tested on Node v24.19)
-- **npm**: v9.0.0 or later
+- **Node.js** v18.0.0 or higher (tested on Node v24.19.0)
+- **npm** v9.0.0 or higher (tested on npm 11.17.0)
 
-### Installation
+### Step-by-Step Setup
 
-1. Navigate to the project directory:
+1. **Clone the repository**
    ```bash
+   git clone <your-repository-url>
    cd GrievanceAI
    ```
 
-2. Install dependencies:
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. Start the local development server:
+3. **Start the development server**
    ```bash
    npm run dev
    ```
+   Open your browser and visit `http://localhost:5173`.
 
-4. Open your browser and navigate to:
+4. **Type-check and build for production (optional)**
+   ```bash
+   npm run build
    ```
-   http://localhost:5173
+
+5. **Preview the production build locally (optional)**
+   ```bash
+   npm run preview
    ```
-
-### Production Build
-To create a production-optimized build and check TypeScript types:
-```bash
-npm run build
-```
-
-To preview the production build locally:
-```bash
-npm run preview
-```
 
 ---
 
-## 📁 Project Architecture
+## 7. Project Structure
 
-```
+```text
 GrievanceAI/
 ├── index.html
 ├── package.json
@@ -110,17 +139,17 @@ GrievanceAI/
     ├── App.tsx
     ├── index.css
     ├── types/
-    │   └── grievance.ts             # Core data contracts & interfaces
+    │   └── grievance.ts                  # TypeScript interfaces & domain types
     ├── data/
-    │   └── syntheticData.ts         # High-fidelity synthetic dataset & metrics
+    │   └── syntheticData.ts              # Synthetic demo dataset & chart series
     └── components/
         ├── common/
-        │   ├── Badge.tsx            # Status, priority & severity tags
-        │   ├── Header.tsx           # Global search, profile & status
-        │   ├── MetricCard.tsx       # KPI cards with delta trends & accents
-        │   ├── Sidebar.tsx          # Responsive navy-purple navigation
-        │   ├── SyntheticBanner.tsx  # Transparency & evaluation disclaimer
-        │   └── ComplaintModal.tsx   # Detailed grievance audit trail modal
+        │   ├── Badge.tsx                 # Priority, status & severity badges
+        │   ├── ComplaintModal.tsx        # Grievance detail & reopen audit modal
+        │   ├── Header.tsx                # Global search, page title & reset action
+        │   ├── MetricCard.tsx            # KPI summary cards with trend indicators
+        │   ├── Sidebar.tsx               # Responsive navigation sidebar
+        │   └── SyntheticBanner.tsx       # Persistent synthetic data disclosure
         └── pages/
             ├── OverviewDashboard.tsx
             ├── ComplaintsExplorer.tsx
@@ -133,10 +162,32 @@ GrievanceAI/
 
 ---
 
-## 🏆 PromptWars P1 Deliverable Verification
+## 8. Screenshots
 
-- [x] Responsive desktop and mobile layout with dark navy/purple visual theme.
-- [x] All 7 required pages fully implemented with active navigation and rich interactions.
-- [x] Recharts analytics (Area, Composed, Horizontal/Vertical Bars, Donut).
-- [x] Complete synthetic dataset with zero claims of live CM Helpline 181 connections.
-- [x] Type-safe codebase passing strict TypeScript compilation.
+> *Replace the placeholder paths below with actual screenshots captured from the live dashboard before final submission.*
+
+### Overview Dashboard
+![Overview Dashboard Placeholder](docs/screenshots/01-overview-dashboard.png)
+*Executive KPIs, 6-month grievance vs. repeat velocity chart, root-cause breakdown, and high-severity clusters.*
+
+### Complaints Explorer & Drilldown Modal
+![Complaints Explorer Placeholder](docs/screenshots/02-complaints-explorer.png)
+*Multi-filter grievance table with repeat-only toggle, SLA breach indicators, and complaint audit modal.*
+
+### Repeat Complaint Detection
+![Repeat Complaint Detection Placeholder](docs/screenshots/03-repeat-detection.png)
+*4-phase chronic grievance loop anatomy and cluster-level churn analysis.*
+
+### Root Cause Intelligence & District Analytics
+![Root Cause Intelligence Placeholder](docs/screenshots/04-root-cause-intelligence.png)
+*Systemic failure mode comparisons alongside district-level repeat rate vs. SLA compliance analytics.*
+
+### Preventive Recommendations & Intervention Tracking
+![Intervention Tracking Placeholder](docs/screenshots/05-intervention-tracking.png)
+*Policy/SOP intervention blueprints and mission milestone execution progress.*
+
+---
+
+## 📄 License / Hackathon Context
+
+Created as a prototype submission for the **PromptWars P1 Challenge**. All data shown is synthetic and intended strictly for demonstration and UI/workflow evaluation.
